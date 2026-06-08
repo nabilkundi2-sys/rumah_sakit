@@ -1,0 +1,118 @@
+<svg width="680" height="720" viewBox="0 0 680 720" xmlns="http://www.w3.org/2000/svg" style="background:white">
+<defs>
+  <marker id="inherit" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+    <polygon points="1,1 11,6 1,11" fill="white" stroke="#534AB7" stroke-width="1.2"/>
+  </marker>
+</defs>
+
+<!-- Abstract class Pasien -->
+<rect x="190" y="30" width="300" height="28" rx="0" fill="#534AB7" stroke="#3C3489" stroke-width="0.5"/>
+<text x="340" y="49" text-anchor="middle" font-size="11" fill="#EEEDFE" font-style="italic" font-family="Arial, sans-serif">&lt;&lt;abstract&gt;&gt; Pasien</text>
+<rect x="190" y="58" width="300" height="110" rx="0" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="200" y="76" font-size="12" fill="#3C3489" font-family="Arial, sans-serif"># id_pasien : string</text>
+<text x="200" y="93" font-size="12" fill="#3C3489" font-family="Arial, sans-serif"># nama : string</text>
+<text x="200" y="110" font-size="12" fill="#3C3489" font-family="Arial, sans-serif"># usia : int</text>
+<text x="200" y="127" font-size="12" fill="#3C3489" font-family="Arial, sans-serif"># lamaRawat : int</text>
+<text x="200" y="144" font-size="12" fill="#3C3489" font-family="Arial, sans-serif"># biayaKamarPerHari : float</text>
+<rect x="190" y="168" width="300" height="74" rx="0" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<line x1="190" y1="168" x2="490" y2="168" stroke="#534AB7" stroke-width="0.5"/>
+<text x="200" y="186" font-size="12" fill="#3C3489" font-family="Arial, sans-serif">+ __construct(...)</text>
+<text x="200" y="203" font-size="12" fill="#3C3489" font-family="Arial, sans-serif" font-style="italic">{abstract} + hitungTotalBiaya() : float</text>
+<text x="200" y="220" font-size="12" fill="#3C3489" font-family="Arial, sans-serif" font-style="italic">{abstract} + cetakKlaimLayanan() : string</text>
+<text x="200" y="237" font-size="12" fill="#3C3489" font-family="Arial, sans-serif">+ getter / setter</text>
+<rect x="190" y="30" width="300" height="212" rx="6" fill="none" stroke="#534AB7" stroke-width="1"/>
+
+<!-- Garis inheritance -->
+<line x1="340" y1="242" x2="340" y2="280" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="80" y1="280" x2="600" y2="280" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="80" y1="280" x2="80" y2="318" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#inherit)"/>
+<line x1="340" y1="280" x2="340" y2="318" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#inherit)"/>
+<line x1="600" y1="280" x2="600" y2="318" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#inherit)"/>
+
+<!-- PasienBPJS -->
+<rect x="20" y="320" width="160" height="24" rx="0" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="100" y="336" text-anchor="middle" font-size="11" fill="#E1F5EE" font-family="Arial, sans-serif">PasienBPJS</text>
+<rect x="20" y="344" width="160" height="56" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="30" y="360" font-size="11" fill="#085041" font-family="Arial, sans-serif">- nomorPBI : string</text>
+<text x="30" y="375" font-size="11" fill="#085041" font-family="Arial, sans-serif">- faskesAsal : string</text>
+<text x="30" y="390" font-size="11" fill="#085041" font-family="Arial, sans-serif">- kelasKamar : string</text>
+<rect x="20" y="400" width="160" height="42" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<line x1="20" y1="400" x2="180" y2="400" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="30" y="417" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ hitungTotalBiaya()</text>
+<text x="30" y="433" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ cetakKlaimLayanan()</text>
+<rect x="20" y="320" width="160" height="122" rx="6" fill="none" stroke="#1D9E75" stroke-width="1"/>
+<rect x="20" y="453" width="160" height="30" rx="6" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="100" y="464" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">Rumus:</text>
+<text x="100" y="477" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">biayaDasar x 10%</text>
+
+<!-- PasienAsuransiSwasta -->
+<rect x="215" y="320" width="250" height="24" rx="0" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="340" y="336" text-anchor="middle" font-size="11" fill="#E1F5EE" font-family="Arial, sans-serif">PasienAsuransiSwasta</text>
+<rect x="215" y="344" width="250" height="56" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="225" y="360" font-size="11" fill="#085041" font-family="Arial, sans-serif">- namaProvider : string</text>
+<text x="225" y="375" font-size="11" fill="#085041" font-family="Arial, sans-serif">- nomorPolis : string</text>
+<text x="225" y="390" font-size="11" fill="#085041" font-family="Arial, sans-serif">- limitCover : float</text>
+<rect x="215" y="400" width="250" height="42" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<line x1="215" y1="400" x2="465" y2="400" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="225" y="417" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ hitungTotalBiaya()</text>
+<text x="225" y="433" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ cetakKlaimLayanan()</text>
+<rect x="215" y="320" width="250" height="122" rx="6" fill="none" stroke="#1D9E75" stroke-width="1"/>
+<rect x="215" y="453" width="250" height="44" rx="6" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="340" y="466" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">Rumus:</text>
+<text x="340" y="479" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">biayaDasar &gt; limitCover maka sisa</text>
+<text x="340" y="492" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">biayaDasar &lt;= limitCover maka 0</text>
+
+<!-- PasienUmum -->
+<rect x="500" y="320" width="160" height="24" rx="0" fill="#1D9E75" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="580" y="336" text-anchor="middle" font-size="11" fill="#E1F5EE" font-family="Arial, sans-serif">PasienUmum</text>
+<rect x="500" y="344" width="160" height="56" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="510" y="360" font-size="11" fill="#085041" font-family="Arial, sans-serif">- nik : string</text>
+<text x="510" y="375" font-size="11" fill="#085041" font-family="Arial, sans-serif">- metodePembayaran : string</text>
+<rect x="500" y="400" width="160" height="42" rx="0" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<line x1="500" y1="400" x2="660" y2="400" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="510" y="417" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ hitungTotalBiaya()</text>
+<text x="510" y="433" font-size="11" fill="#085041" font-family="Arial, sans-serif">+ cetakKlaimLayanan()</text>
+<rect x="500" y="320" width="160" height="122" rx="6" fill="none" stroke="#1D9E75" stroke-width="1"/>
+<rect x="500" y="453" width="160" height="44" rx="6" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="580" y="466" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">Rumus:</text>
+<text x="580" y="479" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">biayaDasar</text>
+<text x="580" y="492" text-anchor="middle" font-size="10" fill="#04342C" font-family="Arial, sans-serif">+ Rp 150.000</text>
+
+<!-- RekamMedis -->
+<rect x="30" y="570" width="180" height="24" rx="0" fill="#BA7517" stroke="#854F0B" stroke-width="0.5"/>
+<text x="120" y="586" text-anchor="middle" font-size="11" fill="#FAEEDA" font-family="Arial, sans-serif">RekamMedis</text>
+<rect x="30" y="594" width="180" height="72" rx="0" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<text x="40" y="610" font-size="11" fill="#633806" font-family="Arial, sans-serif">- idRekam : int</text>
+<text x="40" y="625" font-size="11" fill="#633806" font-family="Arial, sans-serif">- idPasien : string</text>
+<text x="40" y="640" font-size="11" fill="#633806" font-family="Arial, sans-serif">- diagnosa : string</text>
+<text x="40" y="655" font-size="11" fill="#633806" font-family="Arial, sans-serif">- tanggalPeriksa : date</text>
+<rect x="30" y="666" width="180" height="24" rx="0" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<line x1="30" y1="666" x2="210" y2="666" stroke="#BA7517" stroke-width="0.5"/>
+<text x="40" y="682" font-size="11" fill="#633806" font-family="Arial, sans-serif">+ tampilkanRekamMedis()</text>
+<rect x="30" y="570" width="180" height="120" rx="6" fill="none" stroke="#BA7517" stroke-width="1"/>
+
+<!-- Tindakan -->
+<rect x="470" y="570" width="180" height="24" rx="0" fill="#BA7517" stroke="#854F0B" stroke-width="0.5"/>
+<text x="560" y="586" text-anchor="middle" font-size="11" fill="#FAEEDA" font-family="Arial, sans-serif">Tindakan</text>
+<rect x="470" y="594" width="180" height="72" rx="0" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<text x="480" y="610" font-size="11" fill="#633806" font-family="Arial, sans-serif">- idTindakan : int</text>
+<text x="480" y="625" font-size="11" fill="#633806" font-family="Arial, sans-serif">- idPasien : string</text>
+<text x="480" y="640" font-size="11" fill="#633806" font-family="Arial, sans-serif">- namaTindakan : string</text>
+<text x="480" y="655" font-size="11" fill="#633806" font-family="Arial, sans-serif">- biayaTindakan : float</text>
+<rect x="470" y="666" width="180" height="24" rx="0" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<line x1="470" y1="666" x2="650" y2="666" stroke="#BA7517" stroke-width="0.5"/>
+<text x="480" y="682" font-size="11" fill="#633806" font-family="Arial, sans-serif">+ tampilkanTindakan()</text>
+<rect x="470" y="570" width="180" height="120" rx="6" fill="none" stroke="#BA7517" stroke-width="1"/>
+
+<!-- Legend -->
+<rect x="240" y="570" width="200" height="92" rx="8" fill="white" stroke="#ccc" stroke-width="0.5"/>
+<text x="340" y="590" text-anchor="middle" font-size="12" fill="#444" font-weight="bold" font-family="Arial, sans-serif">Keterangan</text>
+<line x1="258" y1="605" x2="298" y2="605" stroke="#534AB7" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="305" y="609" font-size="11" fill="#444" font-family="Arial, sans-serif">inheritance</text>
+<rect x="258" y="618" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="275" y="629" font-size="11" fill="#444" font-family="Arial, sans-serif">Abstract class</text>
+<rect x="258" y="636" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.5"/>
+<text x="275" y="647" font-size="11" fill="#444" font-family="Arial, sans-serif">Subclass</text>
+<rect x="258" y="654" width="12" height="12" rx="2" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<text x="275" y="665" font-size="11" fill="#444" font-family="Arial, sans-serif">Class biasa</text>
+</svg>
